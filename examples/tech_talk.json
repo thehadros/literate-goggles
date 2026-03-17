@@ -1,0 +1,74 @@
+{
+  "title": "Introduction to Async Python",
+  "author": "Jane Developer",
+  "theme": "default",
+  "slides": [
+    {
+      "layout": "title",
+      "title": "Introduction to Async Python",
+      "subtitle": "Writing concurrent code with asyncio"
+    },
+    {
+      "layout": "content",
+      "title": "What is Asynchronous Programming?",
+      "bullets": [
+        "Traditional (synchronous) code executes one task at a time",
+        "Async code can pause a task and resume it later",
+        "    No threads needed for I/O-bound concurrency",
+        "    Uses cooperative multitasking via the event loop",
+        "Great for: network calls, file I/O, database queries"
+      ]
+    },
+    {
+      "layout": "two_column",
+      "title": "Sync vs Async",
+      "left_title": "Synchronous",
+      "left_bullets": [
+        "Blocks while waiting for I/O",
+        "Simple, linear control flow",
+        "One task runs at a time",
+        "Easy to reason about",
+        "Can't scale to many connections"
+      ],
+      "right_title": "Asynchronous",
+      "right_bullets": [
+        "Yields control during I/O waits",
+        "Non-linear — requires await/async",
+        "Many tasks interleaved",
+        "Higher throughput for I/O-bound work",
+        "Scales to thousands of connections"
+      ]
+    },
+    {
+      "layout": "content",
+      "title": "Core Concepts",
+      "bullets": [
+        "async def — defines a coroutine function",
+        "await — suspends the coroutine until the result is ready",
+        "asyncio.run() — creates and runs an event loop",
+        "asyncio.gather() — runs coroutines concurrently",
+        "asyncio.create_task() — schedules a coroutine as a Task"
+      ]
+    },
+    {
+      "layout": "content",
+      "title": "A Simple Example",
+      "body": "import asyncio\n\nasync def fetch_data(url: str) -> str:\n    print(f'Fetching {url}...')\n    await asyncio.sleep(1)  # simulate I/O\n    return f'data from {url}'\n\nasync def main():\n    results = await asyncio.gather(\n        fetch_data('https://api.example.com/a'),\n        fetch_data('https://api.example.com/b'),\n    )\n    print(results)\n\nasyncio.run(main())"
+    },
+    {
+      "layout": "content",
+      "title": "When to Use Async",
+      "bullets": [
+        "I/O-bound workloads — HTTP clients, database queries",
+        "High-concurrency servers — FastAPI, aiohttp",
+        "Real-time applications — chat, streaming, websockets",
+        "NOT recommended for CPU-bound tasks — use multiprocessing instead"
+      ]
+    },
+    {
+      "layout": "blank",
+      "title": "Questions?",
+      "body": "Slides and code samples:\nhttps://github.com/example/async-python-talk"
+    }
+  ]
+}

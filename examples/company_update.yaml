@@ -1,0 +1,63 @@
+# Example: Company Q1 update presentation
+title: "Q1 Company Update"
+author: "Acme Corp"
+theme: corporate  # corporate | default | dark | minimal | vibrant
+
+slides:
+  - layout: title
+    title: "Q1 2026 Company Update"
+    subtitle: "January — March 2026"
+
+  - layout: content
+    title: "Agenda"
+    bullets:
+      - "Financial Highlights"
+      - "Product Milestones"
+      - "Team Growth"
+      - "Q2 Priorities"
+      - "Q&A"
+
+  - layout: content
+    title: "Financial Highlights"
+    bullets:
+      - "Revenue: $4.2M (+22% YoY)"
+      - "ARR: $16.8M"
+      - "    Net new ARR: +$1.1M"
+      - "Gross Margin: 74%"
+      - "Cash Position: $8.5M (18-month runway)"
+
+  - layout: two_column
+    title: "Product Milestones"
+    left_title: "Shipped"
+    left_bullets:
+      - "New dashboard redesign"
+      - "Mobile app v2.0"
+      - "API rate-limit controls"
+      - "SOC 2 Type II certification"
+    right_title: "In Progress"
+    right_bullets:
+      - "AI-powered search (beta)"
+      - "Bulk export feature"
+      - "Webhook delivery guarantees"
+      - "EU data residency"
+
+  - layout: content
+    title: "Team Growth"
+    bullets:
+      - "Headcount: 47 (+8 this quarter)"
+      - "Engineering: 22  |  Sales: 10  |  CS: 8  |  G&A: 7"
+      - "Open roles: 5 (3 engineering, 1 design, 1 sales)"
+      - "eNPS score: 62 (up from 54 in Q4)"
+
+  - layout: content
+    title: "Q2 Priorities"
+    bullets:
+      - "Launch AI-powered search to all customers"
+      - "Close 3 enterprise deals (> $100K ACV each)"
+      - "Reach 99.9% uptime SLA compliance"
+      - "Hire VP of Marketing"
+      - "Complete Series B fundraising process"
+
+  - layout: blank
+    title: "Thank You"
+    body: "Questions? Contact us at investor-relations@acme.com"
